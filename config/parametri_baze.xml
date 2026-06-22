@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<konfiguracija>
+    <host>localhost</host>
+    <baza>izlozba</baza>
+    <korisnik>root</korisnik>
+    <sifra></sifra>
+</konfiguracija>
